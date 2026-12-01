@@ -1,0 +1,12 @@
+[
+  {
+    "scenario":"Valid User",
+    "expectedStatus":201,
+    "email":"dynamic"
+  },
+  {
+    "scenario":"Invalid Email",
+    "expectedStatus":422,
+    "email":"abc"
+  }
+]
